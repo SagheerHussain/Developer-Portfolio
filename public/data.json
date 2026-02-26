@@ -1,0 +1,213 @@
+{
+  "HeroData": [
+    {
+      "imgSrc": "/images/banner/blogforgeCover.webp"
+    },
+    {
+      "imgSrc": "/images/banner/gleamerCover.webp"
+    },
+    {
+      "imgSrc": "/images/banner/learnaxisCover.webp"
+    },
+    {
+      "imgSrc": "/images/banner/studiovaCover.webp"
+    }
+  ],
+  "NavLinkData": [
+    {
+      "label": "Services",
+      "href": "/#services"
+    },
+    {
+      "label": "Portfolio",
+      "href": "/#portfolio"
+    },
+    {
+      "label": "Skills",
+      "href": "/#skills"
+    },
+    {
+      "label": "Testimonials",
+      "href": "/#testimonials"
+    },
+    {
+      "label": "Contact",
+      "href": "/#contact"
+    }
+  ],
+  "ProjectData": [
+    {
+      "coverImg": "/images/project/blogforge.webp",
+      "name": "SaaS Platform"
+    },
+    {
+      "coverImg": "/images/project/gleamer.webp",
+      "name": "E-Commerce App"
+    },
+    {
+      "coverImg": "/images/project/learnaxis.webp",
+      "name": "Fintech Dashboard"
+    },
+    {
+      "coverImg": "/images/project/studiova.webp",
+      "name": "Real Estate Portal"
+    },
+    {
+      "coverImg": "/images/project/homely.webp",
+      "name": "Healthcare API"
+    },
+    {
+      "coverImg": "/images/project/awake.webp",
+      "name": "React Native POS"
+    }
+  ],
+  "RecordData": [
+    {
+      "imgSrc": "/images/records/star.svg",
+      "digit": "10+ Years",
+      "desc": "Experience in Full Stack & MERN development"
+    },
+    {
+      "imgSrc": "/images/records/user.svg",
+      "digit": "50+ Clients",
+      "desc": "Successfully launched SaaS and Enterprise apps"
+    },
+    {
+      "imgSrc": "/images/records/cart.svg",
+      "digit": "100% Scalable",
+      "desc": "High-performance architecture on AWS & Vercel"
+    },
+    {
+      "imgSrc": "/images/records/star.svg",
+      "digit": "90+ Lighthouse",
+      "desc": "SEO and performance optimization expert"
+    }
+  ],
+  "ReviewData": [
+    {
+      "imgSrc": "/images/review/daniel.webp",
+      "name": "Michael R. - SaaS Founder",
+      "rating": 5.0,
+      "desc": "Sagheer built our entire React and Node.js backend. His architectural decisions saved us months of rework. A true MERN expert!"
+    },
+    {
+      "imgSrc": "/images/review/sophia.webp",
+      "name": "Sarah Jenkins - Tech Lead",
+      "rating": 5.0,
+      "desc": "We hired Sagheer for a high-performance custom web application. His React Native skills were crucial for our cross-platform success."
+    },
+    {
+      "imgSrc": "/images/review/marcus.webp",
+      "name": "David T. - Startup CEO",
+      "rating": 4.9,
+      "desc": "If you are looking for a Full Stack Developer in the USA, Sagheer is the one. Our SaaS app loads instantly and scales effortlessly."
+    }
+  ],
+  "SpecializeData": [
+    {
+      "imgSrc": "/images/specialization/webdesign.svg",
+      "title": "Custom Website Development",
+      "desc": "High-performance, SEO-optimized custom business websites and portals."
+    },
+    {
+      "imgSrc": "/images/specialization/logodesign.svg",
+      "title": "MERN Stack Development",
+      "desc": "Scalable web applications built with MongoDB, Express.js, React, and Node.js."
+    },
+    {
+      "imgSrc": "/images/specialization/mobileapp.svg",
+      "title": "SaaS Application Development",
+      "desc": "End-to-end SaaS development with robust server architecture and CI/CD."
+    },
+    {
+      "imgSrc": "/images/specialization/contentwrite.svg",
+      "title": "Mobile App Development",
+      "desc": "Cross-platform mobile apps using React Native for iOS and Android."
+    },
+    {
+      "imgSrc": "/images/specialization/seooptimize.svg",
+      "title": "API Development",
+      "desc": "Secure REST & GraphQL APIs tailored for complex backend integrations."
+    },
+    {
+      "imgSrc": "/images/specialization/digitalmarketing.svg",
+      "title": "Performance & SEO Optimization",
+      "desc": "Enhancing Lighthouse scores, ensuring fast loading (<2s), and semantic HTML."
+    }
+  ],
+  "TechStackData": [
+    {
+      "category": "Frontend",
+      "skills": [
+        "React.js",
+        "JavaScript (ES6+)",
+        "Tailwind CSS",
+        "HTML5 & CSS3",
+        "Next.js",
+        "UI/UX Architecture"
+      ]
+    },
+    {
+      "category": "Backend",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs",
+        "Authentication",
+        "Microservices"
+      ]
+    },
+    {
+      "category": "Mobile & DevOps",
+      "skills": [
+        "React Native",
+        "Git / GitHub",
+        "Vercel / Netlify",
+        "AWS",
+        "CI/CD",
+        "Docker"
+      ]
+    }
+  ],
+  "FooterLinkData": [
+    {
+      "section": "Quick Links",
+      "links": [
+        {
+          "label": "Services",
+          "href": "/#services"
+        },
+        {
+          "label": "Portfolio",
+          "href": "/#portfolio"
+        },
+        {
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "label": "Contact",
+          "href": "/#contact"
+        }
+      ]
+    },
+    {
+      "section": "Connect",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com"
+        },
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com"
+        }
+      ]
+    }
+  ]
+}
